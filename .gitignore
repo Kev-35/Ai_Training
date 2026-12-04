@@ -1,0 +1,10 @@
+# Сборка Maven
+target/
+
+# Настройки IntelliJ IDEA
+.idea/
+*.iml
+
+# Системные файлы ОС
+.DS_Store
+Thumbs.db
