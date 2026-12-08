@@ -1,4 +1,4 @@
-package ru.al_training.part1;
+package ru.al_training.base_1.a_Base;
 
 public class Part1_1_1_getProppertys {
     public static void main(String[] args) {
