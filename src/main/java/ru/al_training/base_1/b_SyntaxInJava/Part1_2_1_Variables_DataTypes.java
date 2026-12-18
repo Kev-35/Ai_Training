@@ -16,7 +16,7 @@ package ru.al_training.base_1.b_SyntaxInJava;
     Ключевое слово final запрещает изменять значение переменной после первого присвоения. Имена констант принято писать в UPPER_SNAKE_CASE. fаinal double MAX_DISCOUNT = 50.0;
      */
 
-public class Part1_2_1_VariablesAndDataTypes {
+public class Part1_2_1_Variables_DataTypes {
     public static void main(String[] args) {
 
         int completedSteps = 7;

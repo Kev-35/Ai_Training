@@ -1,6 +1,6 @@
 package ru.al_training.base_1.b_SyntaxInJava;
 
-public class Part1_2_2_Operators_If_else_switch {
+public class Part1_2_2_Operators_IfElse_Switch {
     public static void main(String[] args) {
         // 1. if_else
         int age = 16;

@@ -4,7 +4,7 @@ import net.datafaker.Faker;
 
 import java.util.Locale;
 
-public class Part1_2_3_CicleForWhileDoWhile {
+public class Part1_2_3_Cicle_For_While_DoWhile {
     public static void main(String[] args) {
         Faker faker = new Faker(Locale.of("en"));
 
