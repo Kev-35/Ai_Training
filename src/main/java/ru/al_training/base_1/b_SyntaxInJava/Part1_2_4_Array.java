@@ -1,6 +1,6 @@
 package ru.al_training.base_1.b_SyntaxInJava;
 
-public class Part1_2_4_ArrayAndString {
+public class Part1_2_4_Array {
     public static void main(String[] args) {
 
         // 1. Одномерные массивы (Arrays)

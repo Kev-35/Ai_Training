@@ -1,6 +1,6 @@
 package ru.al_training.base_1.b_SyntaxInJava;
 
-public class Part1_2_2_Operators_If_else_switch2 {
+public class Part1_2_2_Operators_IfElse_Switch2 {
     public static void main(String[] args) {
         // 1. if-else
         int responseTimeMs = 450;
