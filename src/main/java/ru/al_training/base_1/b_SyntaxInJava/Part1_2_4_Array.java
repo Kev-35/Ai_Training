@@ -10,7 +10,7 @@ public class Part1_2_4_Array {
 
 
         // Длина массива (без круглых скобок!)
-        int size = roles.length; // 3
+        int size = roles.length; // roles.length - 1 последний элемент массива
         System.out.println(size);
 
 
